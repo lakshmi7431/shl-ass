@@ -1,43 +1,35 @@
 import json
-import faiss
-import numpy as np
+import os
 import pickle
-from sentence_transformers import SentenceTransformer
+import numpy as np
 
-MODEL = SentenceTransformer("all-MiniLM-L6-v2")  # fast, free, good enough
+CATALOG = None
 
-def build_index():
-    with open("catalog.json") as f:
-        catalog = json.load(f)
+def load_catalog():
+    global CATALOG
+    if CATALOG is None:
+        with open("catalog.json", "r", encoding="utf-8") as f:
+            CATALOG = json.load(f)
+    return CATALOG
 
-    texts = [
-        f"{item['name']}. {item['description']}. Type: {item['test_type']}"
-        for item in catalog
-    ]
+def simple_search(query: str, top_k: int = 15):
+    catalog = load_catalog()
+    query_words = set(query.lower().split())
+    
+    scores = []
+    for i, item in enumerate(catalog):
+        text = f"{item['name']} {item['description']} {item['test_type']}".lower()
+        text_words = set(text.split())
+        # Score = number of matching words
+        score = len(query_words & text_words)
+        # Bonus for name match
+        if any(w in item['name'].lower() for w in query_words):
+            score += 5
+        scores.append((score, i))
+    
+    scores.sort(reverse=True)
+    return [catalog[i] for _, i in scores[:top_k]]
 
-    embeddings = MODEL.encode(texts, show_progress_bar=True)
-    embeddings = np.array(embeddings).astype("float32")
-
-    index = faiss.IndexFlatL2(embeddings.shape[1])
-    index.add(embeddings)
-
-    faiss.write_index(index, "faiss.index")
-    with open("catalog_meta.pkl", "wb") as f:
-        pickle.dump(catalog, f)
-
-    print(f"Index built with {len(catalog)} items.")
-
-def load_index():
-    index = faiss.read_index("faiss.index")
-    with open("catalog_meta.pkl", "rb") as f:
-        catalog = pickle.load(f)
-    return index, catalog
-
+# Keep same function name so agent.py works unchanged
 def search(query: str, top_k: int = 15):
-    index, catalog = load_index()
-    vec = MODEL.encode([query]).astype("float32")
-    _, indices = index.search(vec, top_k)
-    return [catalog[i] for i in indices[0] if i < len(catalog)]
-
-if __name__ == "__main__":
-    build_index()
+    return simple_search(query, top_k)
