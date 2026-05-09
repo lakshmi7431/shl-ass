@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Verify - Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-reasoning/",
+    "test_type": "A",
+    "description": "Measures numerical reasoning ability. Suitable for graduate and managerial roles requiring data interpretation and numerical analysis."
+  },
+  {
+    "name": "Verify - Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-reasoning/",
+    "test_type": "A",
+    "description": "Measures verbal reasoning ability. Tests ability to evaluate written information and draw logical conclusions."
+  },
+  {
+    "name": "Verify - Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-inductive-reasoning/",
+    "test_type": "A",
+    "description": "Measures inductive reasoning. Tests ability to identify patterns and logical rules in abstract information."
+  },
+  {
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq32r/",
+    "test_type": "P",
+    "description": "Occupational Personality Questionnaire. Measures 32 personality characteristics relevant to work performance including relationships, thinking styles, and feelings/emotions."
+  },
+  {
+    "name": "Motivational Questionnaire (MQ)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/motivational-questionnaire-mq/",
+    "test_type": "P",
+    "description": "Measures what motivates and energizes individuals at work. Covers 18 motivational dimensions."
+  },
+  {
+    "name": "Java (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-new/",
+    "test_type": "K",
+    "description": "Measures knowledge of Java programming including OOP concepts, data structures, algorithms, exception handling, and Java APIs."
+  },
+  {
+    "name": "Python (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+    "test_type": "K",
+    "description": "Measures knowledge of Python programming including syntax, data structures, OOP, libraries, and scripting."
+  },
+  {
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/javascript-new/",
+    "test_type": "K",
+    "description": "Measures JavaScript knowledge including DOM manipulation, ES6+, async programming, and frameworks."
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-new/",
+    "test_type": "K",
+    "description": "Measures SQL knowledge including queries, joins, aggregations, stored procedures, and database design."
+  },
+  {
+    "name": "Microsoft Excel (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-excel-new/",
+    "test_type": "K",
+    "description": "Measures proficiency in Microsoft Excel including formulas, pivot tables, data analysis, and visualization."
+  },
+  {
+    "name": "Automata - Coding",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-coding/",
+    "test_type": "S",
+    "description": "Live coding simulation that measures actual programming ability. Candidates write real code to solve problems."
+  },
+  {
+    "name": "Automata - Front End",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-front-end/",
+    "test_type": "S",
+    "description": "Front-end coding simulation measuring HTML, CSS, JavaScript, and UI development skills."
+  },
+  {
+    "name": "Automata - SQL",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-sql/",
+    "test_type": "S",
+    "description": "SQL coding simulation where candidates write real queries against a live database."
+  },
+  {
+    "name": "Graduate 8.0 - Battery",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/graduate-8-0-battery/",
+    "test_type": "A",
+    "description": "Comprehensive cognitive ability battery for graduate recruitment. Includes verbal, numerical, and inductive reasoning."
+  },
+  {
+    "name": "Verify G+ - General Ability",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-g-plus-general-ability/",
+    "test_type": "A",
+    "description": "Adaptive general cognitive ability test. Measures overall intelligence relevant to workplace performance."
+  },
+  {
+    "name": "Situational Judgement Test (SJT)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/situational-judgement-test/",
+    "test_type": "B",
+    "description": "Measures judgment in realistic work scenarios. Tests decision-making, prioritization, and interpersonal skills."
+  },
+  {
+    "name": "Sales Personality Questionnaire (SPQR)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sales-personality-questionnaire-spqr/",
+    "test_type": "P",
+    "description": "Personality questionnaire specifically designed for sales roles. Measures traits predictive of sales success."
+  },
+  {
+    "name": "Customer Service Scenarios",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/customer-service-scenarios/",
+    "test_type": "B",
+    "description": "Situational judgment for customer service roles. Tests handling of customer interactions and service scenarios."
+  },
+  {
+    "name": "Call Centre Scenarios",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/call-centre-scenarios/",
+    "test_type": "B",
+    "description": "Situational judgment test for call center roles. Measures responses to typical call center situations."
+  },
+  {
+    "name": "Verify - Mechanical Comprehension",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-mechanical-comprehension/",
+    "test_type": "A",
+    "description": "Measures understanding of mechanical and physical concepts. Suitable for engineering and technical roles."
+  },
+  {
+    "name": "C++ (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/c-plus-plus-new/",
+    "test_type": "K",
+    "description": "Measures C++ programming knowledge including OOP, memory management, STL, and advanced C++ concepts."
+  },
+  {
+    "name": "C# (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/c-sharp-new/",
+    "test_type": "K",
+    "description": "Measures C# and .NET knowledge including OOP, LINQ, async/await, and .NET framework concepts."
+  },
+  {
+    "name": "Data Analysis with Python",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/data-analysis-with-python/",
+    "test_type": "K",
+    "description": "Measures ability to analyze data using Python. Covers pandas, numpy, matplotlib, and data manipulation."
+  },
+  {
+    "name": "Machine Learning (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/machine-learning-new/",
+    "test_type": "K",
+    "description": "Measures machine learning knowledge including supervised/unsupervised learning, model evaluation, and ML algorithms."
+  },
+  {
+    "name": "Agile Software Development",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/agile-software-development/",
+    "test_type": "K",
+    "description": "Measures knowledge of Agile methodologies including Scrum, Kanban, sprint planning, and Agile principles."
+  },
+  {
+    "name": "Core Java (Advanced Level)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/core-java-advanced-level/",
+    "test_type": "K",
+    "description": "Advanced Java test covering multithreading, collections, generics, JVM internals, and design patterns."
+  },
+  {
+    "name": "General Ability - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/general-ability-short-form/",
+    "test_type": "A",
+    "description": "Short adaptive cognitive ability test. Quick screening measure of general intelligence for volume hiring."
+  },
+  {
+    "name": "Workplace English Language Test (WELT)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/workplace-english-language-test/",
+    "test_type": "K",
+    "description": "Measures English language proficiency in workplace contexts. Tests reading, comprehension, and communication skills."
+  },
+  {
+    "name": "Technology Professional 8.0 - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/technology-professional-8-0-short-form/",
+    "test_type": "A",
+    "description": "Cognitive ability battery for technology roles. Measures reasoning abilities relevant to IT and technology positions."
+  },
+  {
+    "name": "Smart Interview Live",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/smart-interview-live/",
+    "test_type": "B",
+    "description": "AI-powered video interview solution for structured candidate screening with automated scoring."
+  }
+]
